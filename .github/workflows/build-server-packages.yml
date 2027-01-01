@@ -156,7 +156,7 @@ jobs:
           merge-multiple: true
 
       - name: create GitHub release (all deb/rpm)
-        uses: softprops/action-gh-release@v3.0.4
+        uses: softprops/action-gh-release@v3.0.5
         with:
           tag_name: ${{ steps.release_meta.outputs.version }}
           name: ${{ steps.release_meta.outputs.version }}
