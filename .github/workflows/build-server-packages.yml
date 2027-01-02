@@ -150,13 +150,13 @@ jobs:
           echo "version=server-${{ github.ref_name }}-$TS" >> "$GITHUB_OUTPUT"
 
       - name: download all server packages
-        uses: actions/download-artifact@v6.0.0
+        uses: actions/download-artifact@v8.0.2
         with:
           path: packages
           merge-multiple: true
 
       - name: create GitHub release (all deb/rpm)
-        uses: softprops/action-gh-release@v3.0.4
+        uses: softprops/action-gh-release@v3.0.5
         with:
           tag_name: ${{ steps.release_meta.outputs.version }}
           name: ${{ steps.release_meta.outputs.version }}

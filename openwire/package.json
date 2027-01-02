@@ -27,7 +27,7 @@
     "mdast-util-to-hast": "^13.2.1",
     "qr": "^0.7.2",
     "svelte-i18n": "^4.0.1",
-    "virtua": "^0.54.2"
+    "virtua": "^0.56.1"
   },
   "devDependencies": {
     "@sveltejs/adapter-static": "^4.0.1",
@@ -38,7 +38,7 @@
     "globals": "^17.14.0",
     "svelte": "^5.57.2",
     "svelte-check": "^4.7.7",
-    "typescript": "~6.0.0",
+    "typescript": "~7.0.2",
     "vite": "^8.3.5"
   },
   "allowScripts": {
