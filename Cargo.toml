@@ -15,7 +15,7 @@ resolver = "3"
 rootcell = { path = "rootcell" }
 openwire_core = { path = "openwire_core" }
 tauri-plugin-rootcell = { path = "tauri-plugin-rootcell" }
-tokio = { version = "1.53.1", features = [
+tokio = { version = "1.55.1", features = [
     "rt-multi-thread",
     "macros",
     "sync",
@@ -48,7 +48,7 @@ libp2p = { version = "0.56.0", features = [
     "websocket",
     "upnp",
 ] }
-tracing = "0.1.44"
+tracing = "0.1.45"
 rand = "0.10"
 [patch.crates-io]
 libp2p-mdns = { path = "patches/libp2p-mdns" }

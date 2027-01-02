@@ -10,17 +10,17 @@ thiserror = "2"
 openwire_core = { workspace = true }
 tokio = { workspace = true }
 clap = { version = "4.6", features = ["derive"] }
-serde_json = "1.0.151"
-postcard = { version = "1.1", features = ["alloc"] }
+serde_json = "1.0.158"
+postcard = { version = "1.2", features = ["alloc"] }
 chrono = { version = "0.4", features = ["serde"] }
 crossterm = { version = "0.29", features = ["event-stream"] }
 futures = "0.3.34"
 ratatui = "0.30.2"
-arboard = "3.6"
+arboard = "3.7"
 etcetera = "0.11.0"
 rootcell = { workspace = true }
 hex = "0.4.3"
-unicode-properties = "0.1.4"
+unicode-properties = "0.1.5"
 [package.metadata.docs.rs]
 # docs.rs 构建时使用
 no-deps = true
